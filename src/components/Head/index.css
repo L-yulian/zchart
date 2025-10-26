@@ -1,0 +1,22 @@
+.header {
+  width: 100%;
+  height: 90px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.head-title {
+  width: 500px;
+  position: relative;
+}
+
+.head-title span {
+  color: aliceblue;
+  position: absolute;
+  font-size: 34px;
+  font-weight: 400;
+  top: 5px;
+  width: 100%;
+  text-align: center;
+}

@@ -1,0 +1,24 @@
+#root {
+  width: 100vw;
+  height: 100vh;
+  background-image: url(bg.png);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+.app {
+  width: 1920px;
+  height: 1080px;
+  position: absolute;
+  transform-origin: 0 0;
+  left: 50%;
+  top: 50%;
+}
+
+.line1,
+.line2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
